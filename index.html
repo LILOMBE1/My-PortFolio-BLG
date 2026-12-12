@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingénieur Grâce – Informaticien, Réseaux &amp; Développeur Web/Desktop</title>
+  <meta name="description" content="Portfolio de l'ingénieur Grâce : informaticien spécialisé en réseaux informatiques, développeur d'applications Web et Desktop.">
+  <meta name="keywords" content="informaticien, réseaux informatiques, développeur web, développeur desktop, portfolio, Grâce">
+  <meta name="author" content="Ingénieur Grâce">
+  <meta name="theme-color" content="#050b1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ingénieur Grâce – Informaticien &amp; Développeur Full Stack">
+  <meta property="og:description" content="Réseaux informatiques, développement Web et Desktop.">
+  <meta property="og:image" content="/images/grace1.JPG">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== ÉCRAN DE BIENVENUE ===== -->
+  <div class="welcome" id="welcome" role="status" aria-live="polite">
+    <div class="welcome-glow" aria-hidden="true"></div>
+    <p class="welcome-text">Bienvenu(e) ici, vous êtes ici pour voir les informations concernant l’ingénieur Grâce</p>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#accueil"><span class="brand-mark">G</span> Ingénieur Grâce</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+      <nav aria-label="Navigation principale">
+        <ul class="menu" id="menu">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ACCUEIL ===== -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text-block">
+          <p class="hello">Bonjour, je suis</p>
+          <h1>Ingénieur Grâce</h1>
+          <h2>Informaticien | Spécialiste en réseaux informatiques | Développeur Web &amp; Desktop</h2>
+          <p class="muted">Je transforme les idées en solutions technologiques innovantes, fiables et performantes : réseaux, applications Web et applications Desktop.</p>
+          <div class="btn-row">
+            <a href="#apropos" class="btn btn-glow">Découvrir mon profil</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+          </div>
+        </div>
+        <div class="photo-wrap">
+          <!-- Les deux photos alternent toutes les 5 secondes (voir js/script.js) -->
+          <div class="photo-frame" id="photoFrame">
+            <img src="/images/grace1.JPG" alt="Portrait de l’ingénieur Grâce, photo 1" class="active" width="340" height="340">
+            <img src="/images/grace2.JPG" alt="Portrait de l’ingénieur Grâce, photo 2" width="340" height="340" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">À propos</h2>
+        <div class="about-grid">
+          <article class="glass pad about reveal">
+            <h3>Ingénieur Grâce – Informaticien &amp; Développeur Full Stack</h3>
+            <p>Passionné par les nouvelles technologies et les solutions numériques, je suis un informaticien spécialisé dans les réseaux informatiques ainsi que dans le développement d’applications Web et Desktop.</p>
+            <p>Je possède de solides compétences dans la conception, l’installation, la configuration, l’administration et la maintenance des infrastructures réseaux. Je m’intéresse particulièrement à la sécurité informatique, à l’optimisation des performances des réseaux et à la mise en place de solutions informatiques fiables et évolutives.</p>
+            <p>Dans le domaine du développement, je suis capable de concevoir et de réaliser des applications Web modernes, dynamiques et responsives, ainsi que des applications Desktop adaptées aux besoins des utilisateurs et des entreprises.</p>
+            <p>Mon objectif est de mettre mes connaissances techniques, ma créativité et mon esprit d’analyse au service de projets innovants, en proposant des solutions technologiques efficaces, performantes et adaptées aux défis du monde numérique.</p>
+          </article>
+          <aside class="glass pad reveal">
+            <h3>Mes domaines de compétence :</h3>
+            <ul class="check-list">
+            <li>✔ Administration et configuration des réseaux informatiques.</li>
+            <li>✔ Installation et maintenance des infrastructures informatiques.</li>
+            <li>✔ Sécurité et dépannage des réseaux.</li>
+            <li>✔ Développement d’applications Web.</li>
+            <li>✔ Développement d’applications Desktop.</li>
+            <li>✔ Conception et gestion de bases de données.</li>
+            <li>✔ Création d’interfaces modernes et responsives.</li>
+            </ul>
+          </aside>
+        </div>
+        <blockquote class="glass vision reveal"><strong>Ma vision :</strong> Transformer les idées en solutions technologiques concrètes, innovantes et performantes.</blockquote>
+      </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section id="competences" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal">Mes compétences</h2>
+        <div class="grid grid-4">
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🌐</span>
+            <h3>Réseaux informatiques</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Réseaux informatiques : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:80%"></div></div>
+            <small>80%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🖧</span>
+            <h3>Administration systèmes et réseaux</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Administration systèmes et réseaux : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:70%"></div></div>
+            <small>70%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">⚙️</span>
+            <h3>Configuration et maintenance réseau</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Configuration et maintenance réseau : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:75%"></div></div>
+            <small>75%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🛡️</span>
+            <h3>Sécurité informatique</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Sécurité informatique : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:70%"></div></div>
+            <small>70%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">💻</span>
+            <h3>Développement Web</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Développement Web : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:75%"></div></div>
+            <small>75%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🖥️</span>
+            <h3>Développement d’applications Desktop</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Développement d’applications Desktop : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:75%"></div></div>
+            <small>75%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🗄️</span>
+            <h3>Bases de données</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Bases de données : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:70%"></div></div>
+            <small>70%</small>
+          </div>
+          <div class="card glass reveal">
+            <span class="icon" aria-hidden="true">🎨</span>
+            <h3>Conception d’interfaces utilisateur</h3>
+            <!-- Niveau : modifiez la valeur de --w (0% à 100%) et le texte à droite -->
+            <div class="bar" role="img" aria-label="Conception d’interfaces utilisateur : niveau indicatif 75 pour cent"><div class="bar-fill" style="--w:55%"></div></div>
+            <small>55%</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Mes services</h2>
+        <div class="grid grid-4">
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">📡</span>
+            <h3>Installation et configuration de réseaux informatiques</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🔧</span>
+            <h3>Administration et maintenance des réseaux</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🩺</span>
+            <h3>Dépannage informatique</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🔒</span>
+            <h3>Sécurisation des infrastructures réseaux</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🌍</span>
+            <h3>Création de sites Web</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🧩</span>
+            <h3>Développement d’applications Web</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">🖥️</span>
+            <h3>Développement d’applications Desktop</h3>
+          </div>
+          <div class="card glass reveal center">
+            <span class="icon round" aria-hidden="true">💡</span>
+            <h3>Conception de solutions informatiques personnalisées</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section id="projets" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal">Mes projets</h2>
+        <p class="muted center-text reveal">Projets de démonstration, à remplacer par mes réalisations.</p>
+        <div class="grid grid-3">
+          <article class="card glass reveal project">
+            <div class="project-img" aria-hidden="true"><span>📡</span><em class="badge">Exemple</em></div>
+            <div class="project-body">
+              <h3>Réseau d’entreprise sécurisé</h3>
+              <p class="muted">Exemple : conception et configuration d’un réseau local avec segmentation VLAN et règles de sécurité.</p>
+              <div class="tags"><span>Cisco</span><span>VLAN</span><span>Pare-feu</span></div>
+              <a href="#contact" class="btn btn-outline">Voir le projet</a>
+            </div>
+          </article>
+          <article class="card glass reveal project">
+            <div class="project-img" aria-hidden="true"><span>🌍</span><em class="badge">Exemple</em></div>
+            <div class="project-body">
+              <h3>Site Web vitrine</h3>
+              <p class="muted">Exemple : site responsive et rapide pour présenter une entreprise ou une organisation.</p>
+              <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <a href="#contact" class="btn btn-outline">Voir le projet</a>
+            </div>
+          </article>
+          <article class="card glass reveal project">
+            <div class="project-img" aria-hidden="true"><span>🖥️</span><em class="badge">Exemple</em></div>
+            <div class="project-body">
+              <h3>Application Desktop de gestion</h3>
+              <p class="muted">Exemple : application de bureau pour gérer clients, stocks et rapports avec base de données.</p>
+              <div class="tags"><span>Desktop</span><span>SQL</span><span>Interface</span></div>
+              <a href="#contact" class="btn btn-outline">Voir le projet</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <div class="contact-grid">
+          <div class="glass pad reveal">
+            <h3>Parlons de votre projet</h3>
+            <ul class="contact-list">
+              <li>✉️ <a href="mailto:lilombegrace5@gmail.com">lilombegrace5@gmail.com</a></li>
+              <li>📞 <a href="tel:+243820544773">+243 820 544 773</a></li>
+              <li>💬 <a href="https://wa.me/243820544773" target="_blank" rel="noopener noreferrer">+243 820 544 773 (WhatsApp)</a></li>
+            </ul>
+            <div class="btn-col">
+              <a class="btn btn-glow" href="mailto:lilombegrace5@gmail.com">✉️ Envoyer un e-mail</a>
+              <a class="btn btn-outline" href="tel:+243820544773">📞 Passer un appel</a>
+              <a class="btn btn-wa" href="https://wa.me/243820544773" target="_blank" rel="noopener noreferrer">💬 Écrire sur WhatsApp</a>
+            </div>
+          </div>
+          <form class="glass pad reveal" id="contactForm" novalidate>
+            <div class="row2">
+              <div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name"><span class="error" id="nom-err" role="alert"></span></div>
+              <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email"><span class="error" id="email-err" role="alert"></span></div>
+            </div>
+            <div class="field"><label for="sujet">Sujet</label><input id="sujet" name="sujet" type="text"><span class="error" id="sujet-err" role="alert"></span></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><span class="error" id="message-err" role="alert"></span></div>
+            <button type="submit" class="btn btn-glow">Préparer mon e-mail</button>
+            <p class="muted small" id="formStatus" role="status">Ce formulaire ouvre votre application e-mail avec le message pré-rempli (aucun serveur d’envoi n’est configuré).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="site-footer">
+    <div class="container center-text">
+      <nav class="footer-links" aria-label="Liens du pied de page">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#services">Services</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p>© 2026 Ingénieur Grâce. Tous droits réservés.</p>
+      <p class="muted">Portfolio professionnel – Informaticien &amp; Développeur Web/Desktop.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BOUTONS FLOTTANTS ===== -->
+  <a class="float-btn whatsapp" href="https://wa.me/243820544773" target="_blank" rel="noopener noreferrer" aria-label="Discuter sur WhatsApp">💬</a>
+  <button class="float-btn to-top" id="toTop" aria-label="Remonter en haut de la page">↑</button>
+
+</body>
+</html>
